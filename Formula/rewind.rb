@@ -1,25 +1,25 @@
 class Rewind < Formula
   desc "Watch your AI coding partner's file changes live, as a scrollable timeline of diffs"
   homepage "https://github.com/DesertWolf/rewind"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/DesertWolf/rewind/releases/download/v0.1.0/rewind-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "fa50341b1dc115062e80057ab298e752f0fff381884661de40fde38d49aa6fa1"
+      url "https://github.com/DesertWolf/rewind/releases/download/v0.1.1/rewind-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "94d1654589c65b7a07d75febd41086884297016964ebca75d67f06a3ad335c56"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/DesertWolf/rewind/releases/download/v0.1.0/rewind-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "243f20b0a868690930cc1db5b379ea35d6986595c37bec977eab546fa4f7970a"
+      url "https://github.com/DesertWolf/rewind/releases/download/v0.1.1/rewind-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "114df2b4c6ccb01752034a8b18135a810017356c85369231262376fb33271a35"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/DesertWolf/rewind/releases/download/v0.1.0/rewind-tui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "843d1c14490c63502b6beb1ba9accb8f706560bab455d5a5ddaa0e6829b414b2"
+      url "https://github.com/DesertWolf/rewind/releases/download/v0.1.1/rewind-tui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4a975e8190de125418ae3319809c0906fcb760268f468cf91444b2b5af266066"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/DesertWolf/rewind/releases/download/v0.1.0/rewind-tui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "877699d4948a0b90d183952c85157063012728243f735d98e01195e411158410"
+      url "https://github.com/DesertWolf/rewind/releases/download/v0.1.1/rewind-tui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f355579f44552ab31b8cd99ccbf5eab11e91945f005b6a9d9da5e1181bd41975"
     end
   end
   license "MIT"
